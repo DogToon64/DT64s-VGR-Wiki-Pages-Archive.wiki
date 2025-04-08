@@ -1,0 +1,5 @@
+Welcome to the DT64s-VGR-Wiki-Pages-Archive wiki!
+
+This is where I'll archive pages I've worked on over on the VG Resource Wiki. This wiki may also contain WIP pages and shit like that.
+
+FYI: I don't expect anything to happen to the current wiki when the new version of The Spriters Resource goes live (there will be a new wiki), but just in case, I'll archive some stuff here.
