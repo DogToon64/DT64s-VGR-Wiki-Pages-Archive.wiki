@@ -1,3 +1,13 @@
+{{WIP}}
+
+{{Gameinfo
+| title=        Game & Wario
+| altimage=     Game and Wario - Boxart.png
+| developers=   [[:Category:Games developed by Nintendo SPD|Nintendo SPD]], [[:Category:Games developed by Intelligent Systems|Intelligent Systems]]
+| publisher=    Nintendo
+| system=       Wii U
+}}
+
 '''''Game & Wario''''' is a party game developed by Nintendo SPD and Intelligent Systems and published by Nintendo. It was released exclusively for the [[Wii U]] on March 28, 2013 in Japan, June 23, 2013 in North America, and June 28, 2013 in Europe. It is the eighth installment in the ''WarioWare'' series (which is also considered by some as a spin-off title). Unlike other ''WarioWare'' games, ''Game & Wario'' features sixteen lengthier minigames instead of a large collection of microgames.
 
 ==File Formats==
@@ -144,3 +154,8 @@
 * [https://www.models-resource.com/wii_u/gameandwario/ The Models Resource]
 * [https://www.textures-resource.com/wii_u/gamewario/ The Textures Resource]
 * [https://www.sounds-resource.com/wii_u/gameandwario/ The Sounds Resource]
+
+
+[[Category:Wii U Games]]
+[[Category:Games developed by Nintendo SPD|Nintendo SPD]]
+[[Category:Games developed by Intelligent Systems|Intelligent Systems]]
