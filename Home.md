@@ -4,4 +4,4 @@ This is where I'll archive pages I've worked on over on the VG Resource Wiki. Th
 
 FYI: I don't expect anything to happen to the current wiki when the new version of The Spriters Resource goes live (there will be a new wiki), but just in case, I'll archive some stuff here.
 
-(I'm also learning how GitHub wikis work, so expect a bunch of oopsies.)
+(I'm also learning how GitHub wikis work, so expect a bunch of oopsies and possibly broken stuff.)
