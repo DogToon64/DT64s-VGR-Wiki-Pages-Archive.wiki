@@ -1,0 +1,27 @@
+{{WIP}}
+
+{{Gameinfo
+| title=      Luigi's Mansion: Dark Moon
+| aka=        Luigi's Mansion 2, Luigi Mansion 2 (JP)
+| altimage=   LMDM - Boxart.jpg
+| developer=  Next Level Games
+| publisher=  Nintendo
+| system=     Nintendo 3DS
+}}
+
+'''''Luigi's Mansion: Dark Moon''''' (known as '''''Luigi Mansion 2''''' in Japan, and '''''Luigi's Mansion 2''''' elsewhere) is an action-adventure game developed by Next Level Games and published by Nintendo. It was released for the [[Nintendo 3DS]] throughout March 2013. It is the second game in the Luigi's Mansion series and the sequel to [[Luigi's Mansion|the first game]]. An [[Arcade|arcade]] game based on Luigi's Mansion: Dark Moon developed by Capcom titled '''''[[Luigi's Mansion Arcade]]''''' was released on June 18, 2015. An HD remake developed by Tantalus Media titled '''''[[Luigi's Mansion 2 HD]]''''' was released for the [[Nintendo Switch]] on June 27, 2024.
+
+==File Formats==
+* '''.data/.dict''' - Archive files, in pairs 
+* '''.bnk''' - Audio archive, although it is labeled as a Wwiseaudio file type, it actually uses .BCSTM compression
+* '''.pck''' - Audio archive
+
+==Ripping Tools==
+===Switch Toolbox===
+[https://github.com/KillzXGaming/Switch-Toolbox Switch Toolbox] - A tool that can open and extract assets from the game's .dict files.
+
+==VG Resource Pages==
+* [https://www.spriters-resource.com/3ds/luigismansion2/ The Spriters Resource]
+* [https://www.models-resource.com/3ds/luigismansiondarkmoon/ The Models Resource]
+* [https://www.textures-resource.com/3ds/luigismansiondarkmoon/ The Textures Resource]
+* [https://www.sounds-resource.com/3ds/luigismansiondarkmoon/ The Sounds Resource]
