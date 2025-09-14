@@ -8,7 +8,7 @@
 | systems=    [[:Category:Windows Games|Microsoft Windows]], [[:Category:Mobile Games|iOS]], [[:Category:Mobile Games|Android]], [[:Category:Mobile Games|Windows Phone]], [[:Category:Wii Games|Wii]], [[:Category:PlayStation 3 Games|PlayStation 3]], [[:Category:Xbox 360 Games|Xbox 360]]
 }}
 
-'''''Sonic the Hedgehog 4: Episode I''''' is a platform game developed by Dimps and Sonic Team and published by Sega. It was released for [[Mobile|iOS]], [[Wii]], [[PlayStation 3]], and [[Xbox 360]] in October 2010, Windows Phone on June 15, 2011, and [[PC|Microsoft Windows]] and Android in January 2012. The game was initially planned to be released exclusively on mobile devices as a spin-off title before it became a multiplatform, mainline Sonic game. It was also intended to be the first episode of a trilogy; the [[Sonic the Hedgehog 4: Episode II|second episode]] was released in 2012, and the third was canceled.
+'''''Sonic the Hedgehog 4: Episode I''''' is a platform game developed by Dimps and Sonic Team and published by Sega. It was released for [[Mobile|iOS]], [[Wii]], [[PlayStation 3]], and [[Xbox 360]] in October 2010, [[Mobile|Windows Phone]] on June 15, 2011, and [[PC|Microsoft Windows]] and [[Mobile|Android]] in January 2012. The game was initially planned to be released exclusively on mobile devices as a spin-off title before it became a multiplatform, mainline Sonic game. It was also intended to be the first episode of a trilogy; the [[Sonic the Hedgehog 4: Episode II|second episode]] was released in 2012, but the third episode was canceled.
 
 ==File Formats==
 ===Common/Shared===
@@ -22,25 +22,30 @@
 
 ===Microsoft Windows===
 * '''.zno''' - Model file
+* '''.znm''' - Animation file
 
 ===Mobile===
-* '''.dz''' - Archive file
+* '''.dz''' - Archive file (the .OBB file in the Android version is the same format)
 * '''.png''' - Image file
 * '''.pvr''' - Sprite/Texture file
 * '''.ino''' - Model file
+* '''.inm''' - Animation file
 * '''.mp3''' - Audio file
 * '''.wav''' - Audio file
 
 ===Wii===
 * '''.gvr''' - Sprite/Texture file
 * '''.gno''' - Model file
+* '''.gnm''' - Animation file
 * '''[https://wiki.vg-resource.com/Wii#BRSAR.2FBRSTM .brsar]''' - Audio archive
 
 ===PlayStation 3===
 * '''.cno''' - Model file
+* '''.cnm''' - Animation file
 
 ===Xbox 360===
 * '''.eno''' - Model file
+* '''.enm''' - Animation file
 
 ==Ripping Tools==
 ===Common/Shared===
@@ -49,12 +54,12 @@
 * [https://web.archive.org/web/20150725191544/http://projects.sappharad.com/tools/ambextract-windows.zip Windows]
 * [https://web.archive.org/web/20150725191543/http://projects.sappharad.com/tools/ambextract-linux.tar.gz Linux]
 
-('''Note:''' If this tool doesn't work, use [https://wiki.vg-resource.com/Sonic_the_Hedgehog_4:_Episode_I#Sonic_4_Mod_Loader Sonic4ModLoader])
+('''Note:''' If this tool doesn't work, see [https://wiki.vg-resource.com/Sonic_the_Hedgehog_4:_Episode_I#Sonic_4_Mod_Loader Sonic4ModLoader])
 
 ====Sonic 4 Mod Loader====
 [https://gamebanana.com/tools/6546 Sonic 4 Mod Loader] contains a few tools for managing Sonic 4 mods. One of the included tools is AMB Patcher, which can extract contents from an .amb file.
 
-('''Note:''' If it doesn't work, use [https://wiki.vg-resource.com/Sonic_the_Hedgehog_4:_Episode_I#AMBextract AMBextract])
+('''Note:''' If it doesn't work, see [https://wiki.vg-resource.com/Sonic_the_Hedgehog_4:_Episode_I#AMBextract AMBextract])
 
 ====Switch Toolbox====
 Switch Toolbox can convert .dds files to .png. It can be found [https://github.com/KillzXGaming/Switch-Toolbox here].
@@ -66,18 +71,19 @@ Sega NN Tools can import models that use the aforementioned model formats into B
 Random Talking Bush's [https://github.com/RandomTBush/RTB-3DSMax-Scripts/blob/main/Scripts/SegaNNLibrary_NO.ms Sega *NO MaxScript] can import models from the Windows, Wii, and Xbox 360 versions of Sonic 4: Episode I into 3ds Max. However, it doesn't support the model formats used in the PlayStation 3 and Mobile ports.
 
 ====Sonic Audio Tools====
-Sonic Audio Tools can extract .csb files by drag-and-dropping them onto Csb Editor. It can be found [https://github.com/blueskythlikesclouds/SonicAudioTools here].
-
-===Wii===
-====Puyo Tools====
-Puyo Tools can convert .gvr files to .png files and vice versa. It can be found [https://github.com/nickworonekin/puyotools here].
+Sonic Audio Tools can extract .csb files by drag-and-dropping them onto Csb Editor (CsbEditor.exe). The tool can be found [https://github.com/blueskythlikesclouds/SonicAudioTools here]. However, the tool does not support the .csb file from the Wii version of the game.
 
 ===Mobile===
 ====[https://wiki.vg-resource.com/QuickBMS QuickBMS]====
 [https://aluigi.altervista.org/bms/vector.bms This] script can extract the .obb and .dz files.
+([https://web.archive.org/web/20250626145358if_/https://aluigi.altervista.org/bms/vector.bms Backup link])
 
 ====PVRTexTool====
 [https://cdn.imgtec.com/sdk/OFFLINE/PVRTexToolSetup-2023_R2.exe PVRTexTool] can edit and extract the mobile port's .pvr files. For info about fixing the sprites and textures, see the [https://wiki.vg-resource.com/Sonic_the_Hedgehog_4:_Episode_I#Fixing_Sprites_and_Textures_from_the_Mobile_Port tutorial] below.
+
+===Wii===
+====Puyo Tools====
+Puyo Tools can convert .gvr files to .png files and vice versa. It can be found [https://github.com/nickworonekin/puyotools here].
 
 ==Tutorials==
 ===Fixing Sprites and Textures from the Mobile Port===
@@ -135,7 +141,7 @@ To export a model, select ''"File > Export > Export..."'' and save the model whe
 * [https://www.spriters-resource.com/pc_computer/sonicthehedgehog4episodei/ The Spriters Resource]
 * [https://www.models-resource.com/pc_computer/sonicthehedgehog4episodei/ The Models Resource]
 * [https://www.textures-resource.com/pc_computer/sonicthehedgehog4episodei/ The Textures Resource]
-* [https://www.sounds-resource.com/pc_computer/sonic4ep1/ The Sounds Resource]
+* [https://www.sounds-resource.com/pc_computer/sonicthehedgehog4episodei/ The Sounds Resource]
 
 ===Mobile===
 * [https://www.spriters-resource.com/mobile/sonicthehedgehog4episodei/ The Spriters Resource]
