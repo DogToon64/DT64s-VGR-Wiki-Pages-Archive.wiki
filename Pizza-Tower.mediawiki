@@ -1,0 +1,26 @@
+{{Gameinfo
+| title=      Pizza Tower
+| developer=  Tour De Pizza
+| publishers= [[:Category:Games published by Tour De Pizza|Tour De Pizza]], [[:Category:Games published by Fangamer|Fangamer]] (physical version for Nintendo Switch)
+| systems=    [[:Category:Windows Games|Windows]], [[:Category:Nintendo Switch Games|Nintendo Switch]]
+}}
+
+'''''Pizza Tower''''' is an action-platformer indie game that was developed and published by Tour De Pizza. It was released for [[PC|Windows]] on January 26, 2023. It was later released about a year later for the [[Nintendo Switch]] on August 27, 2024, with the physical version being published by Fangamer.
+
+==File Formats==
+* data.win - Game data
+* .png - Image file
+* .bank - Audio archive
+* .ttf - Font file
+
+==Ripping Tools==
+* [https://github.com/krzys-h/UndertaleModTool/releases Undertale Mod Tool] - A tool that can open, extract, and modify content inside the game's data.win file.
+* [https://forum.bigant.com/thread-5237.html Fmod Bank Tools] - A tool that can extract files from the game's .bank files.
+
+==VG Resource Pages==
+===PC===
+* [https://www.spriters-resource.com/pc_computer/pizzatower/ The Spriters Resource]
+* [https://www.sounds-resource.com/pc_computer/pizzatower/ The Sounds Resource]
+
+===Nintendo Switch===
+* [https://www.spriters-resource.com/nintendo_switch/pizzatower/ The Spriters Resource]
