@@ -1,0 +1,461 @@
+'''Unity''' is a multiplatform [[Game Engines|game engine]] that was released on June 8, 2005 and has been used in many games ever since. It is a commonly used engine, especially with games that are developed for mobile devices.
+
+==Tools==
+There are some tools circling around for ripping assets from Unity games.
+
+===AssetRipper===
+'''[[AssetRipper]]''' is a tool for exploring and extracting content from Unity Asset files. Unlike other programs, AssetRipper has official Mac and Linux releases. More information about the program can be found [https://assetripper.github.io/AssetRipper/index.html here] and its GitHub repository can be found [https://github.com/AssetRipper/AssetRipper/releases here].
+
+===AssetStudio===
+'''[[AssetStudio]]''' is a tool for exploring and extracting content from Unity Asset files. It is no longer being updated as of 2023. It can rip models, sounds, textures, and more. Its GitHub repository can be found [https://github.com/Perfare/AssetStudio here].
+
+====AssetStudioMod====
+'''AssetStudioMod''' is a modified version of AssetStudio that's mainly focused on newer engine versions, UI optimization, and functionality enhancements. Its GitHub repository can be found [https://github.com/aelurum/AssetStudio here].
+
+====AnimeStudio====
+'''AnimeStudio''' is a modified version of AssetStudio that's mainly focused on encrypted Unity games (such as Genshin Impact). Its GitHub repository can be found [https://github.com/Escartem/AnimeStudio here].
+
+===Unity Assets Bundle Extractor===
+'''[[Unity Assets Bundle Extractor]]''' (UABE for short) contains the bare minimum for extracting content from Unity games. It is no longer being updated as of 2022 and is recommended to use UABEA instead. Its GitHub repository can be found [https://github.com/DerPopo/UABE here].
+
+===UABEA===
+'''[[UABEA]]''' is a tool that can extract content from newer versions of Unity. Its GitHub repository can be found [https://github.com/nesrak1/UABEA here].
+
+==File Formats==
+* '''levelX''' - Scenes
+* '''sharedassetsX.assets''' - Scene Assets
+* '''globalgamemanager''' - Project Settings
+* '''globalgamemanager.assets''' - Project Settings Assets
+* '''Resources/unity default resources''' - Default Engine Assets
+* '''Resources/unity_builtin_extra''' - Default Engine Shaders
+
+A more detailed list can be found [https://docs.unity3d.com/6000.3/Documentation/Manual/build-content-output.html here.]
+
+==Tutorials==
+[https://www.vg-resource.com/thread-31141.html Hallow's Unity game ripping tutorial]
+
+==Lists of games that run on Unity==
+''The following lists are not complete; feel free to add any game that runs on the aforementioned engine to any of the lists.''
+===[[PC]]===
+{| class="wikitable sortable"
+|-
+! Game !! Version
+|-
+| [[Amanda the Adventurer]] || ?
+|-
+| [[Amanda the Adventurer 2]] || ?
+|-
+| [[Amanda the Adventurer 3]] || ?
+|-
+| [[Amanda the Adventurer: Pilot Episode]] || ?
+|-
+| [[Baldi's Basics Classic Remastered]] || ?
+|-
+| [[Baldi's Basics Field Trip Demo: Camping]] || ?
+|-
+| [[Baldi's Basics Plus]] || ?
+|-
+| [[Bubsy 3D: Bubsy Visits the James Turrell Retrospective]] || ?
+|-
+| [[Cheese Rolling]] || 2022.3.62f2
+|-
+| [[Creativerse]] || ?
+|-
+| [[Dr Livesey Rom And Death Edition]] || 2022.1.24f1
+|-
+| [[Indie Game Battle]] || ?
+|-
+| [[Muck]] || 2019.4.19f1
+|-
+| [[R.E.P.O.]] || ?
+|-
+| [[The Murder of Sonic the Hedgehog]] || 2021.3.9f1
+|-
+| [[World of JumpStart]] || ?
+|-
+| [[Yo! Noid 2: Enter the Void]] || ?
+|}
+
+===[[Mobile]]===
+{| class="wikitable sortable"
+|-
+! Game !! Version !! Notes
+|-
+| [[Agent P: DoofenDASH]] || ?
+|-
+| [[Animal Crossing: Pocket Camp]] || ?
+|-
+| [[Animal Crossing: Pocket Camp Complete|Animal Crossing: Pocket Camp]] || ?
+|-
+| [[Angry Birds Action!]] || 5.2.1p3
+|-
+| [[Angry Birds Epic]] || ?
+|-
+| [[Angry Birds Evolution]] || ?
+|-
+| [[Angry Birds Rush]] || ?
+|-
+| [[Avocado Bulk]] || 2021.3.14f1
+|-
+| [[Bad Piggies 2]] || 2022.3.5f1
+|-
+| [[Banana Kong]] || ?
+|-
+| [[Banana Kong 2]] || 2022.3.45f1
+|-
+| [[Banana Kong Blast]] || ?
+|-
+| [[Crash Bandicoot: On the Run!]] || ?
+|-
+| [[Disney Mirrorverse]] || ?
+|-
+| [[Disney Solitaire]] || 2021.3.56f2
+|-
+| [[Disney XD Grand Prix]] || ?
+|-
+| [[Doodle Jump Galaxy]] || ?
+|-
+| [[Dr. Mario World]] || ?
+|-
+| [[Flying Gorilla]] || ?
+|-
+| [[Home: Boov Pop!]] || 5.4.1f1
+|-
+| [[Inside Out Thought Bubbles]] || ?
+|-
+| [[LEGO Nexo Knights: Merlok 2.0]] || ?
+|-
+| [[Looney Tunes: World of Mayhem]] || ?
+|-
+| [[Love Balls]] || ?
+|-
+| [[M&M's Adventure (2022)|M&M's Adventure]] || 2022.3.36f1 || 2022 release, not to be confused with the 2008 release
+|-
+| [[Mario Kart Tour]] || ?
+|-
+| [[MONOPOLY Match]] || 2022.3.54f1
+|-
+| [[My Mammott]] || 5.4.0f3
+|-
+| [[My PomPom]] || 5.4.0f3
+|-
+| [[My Singing Monsters Thumpies]] || 2022.3.10f1
+|-
+| [[Nemo's Aqua POP]] || 2020.3.38f1
+|-
+| [[Paper Toss]] || ?
+|-
+| [[Pocket Shrek]] || 5.6.5p1
+|-
+| [[Pokémon Go]] || ?
+|-
+| [[Pokémon HOME]] || ? || Switch version doesn't use Unity
+|-
+| [[Pokémon Rumble Rush]] || ?
+|-
+| [[Pokémon Smile]] || ?
+|-
+| [[Rovio Classics: Angry Birds]] || ?
+|-
+| [[Rubik's Match]] || 2022.3.64f1
+|-
+| [[Sonic Dream Team]] || ?
+|-
+| [[Sonic Forces: Speed Battle]] || ?
+|-
+| [[SpongeBob's Game Frenzy]] || 5.3.5f1
+|-
+| [[Subway Surfers]] || ?
+|-
+| [[Super Mario Run]] || ?
+|-
+| [[The 7D Mine Train]] || 4.5.5f1
+|-
+| [[TheOdd1sOut: Let's Bounce]] || 2021.3.9f1
+|-
+| [[Toro and Friends: Onsen Town]] || ?
+|-
+| [[Toy Story: Smash It!]] || ?
+|-
+| [[Wrecking Squad]] || 2017.3.1p4
+|-
+| [[Yo Mama Arcade]] || 2017.1.3f1
+|}
+
+===[[Browser]]===
+{| class="wikitable sortable"
+|-
+! Game !! Version
+|-
+| [[Bomb It Kart Racer]] || 4.2.0f4
+|-
+| [[Cartoon Network Universe: FusionFall]] || ?
+|-
+| [[Disney Emoji Blitz]] || ?
+|-
+| [[DreamWorks Dragons: Wild Skies]] || ?
+|-
+| [[Family Guy Online]] || ?
+|-
+| [[Green Lantern: Emerald Adventures]] || ?
+|-
+| [[Honey Defender: Case of the Honey Heist]] || 2.6.1f3
+|-
+| [[JumpStart Ghost Town Grab]] || ?
+|-
+| [[Kung Fu Panda: Kung Fu Rumble]] || 3.4.2f3
+|-
+| [[LEGO Star Wars: The Quest for R2-D2]] || ?
+|-
+| [[Looney Tunes: Robot Rampage]] || ?
+|-
+| [[Madagascar 3: Race Across Europe]] || ?
+|-
+| [[Nick Racers Revolution 3D]] || 3.4.0f5
+|-
+| [[Rio 2: Samba Party]] || ?
+|-
+| [[Sugar Rush Speedway]] || ?
+|-
+| [[Tom and Jerry: Colossal Catastrophe]] || 4.5.3f3
+|}
+
+===[[Wii]]===
+{| class="wikitable sortable"
+|-
+! Game !! Version
+|-
+| [[JumpStart Escape from Adventure Island]] || ?
+|-
+| [[JumpStart Get Moving Family Fitness]] || ?
+|-
+| [[JumpStart Pet Rescue]] || ?
+|-
+| [[Santa Claus is Comin' to Town]] || 3.4.1f5
+|}
+
+===[[Wii U]]===
+{| class="wikitable sortable"
+|-
+! Game !! Version
+|-
+| [[Bigley's Revenge]] || 4.3.7f1
+|-
+| [[Cube Life: Island Survival]] || 4.3.7f1
+|-
+| [[Humanitarian Helicopter]] || 4.3.7f1
+|-
+| [[IQ Test]] || 4.2.2f1-wiiu15
+|-
+| [[Jumpy Cat]] || 4.2.2f1-wiiu15
+|-
+| [[Meme Run]] || 4.2.2f1-wiiu15
+|}
+
+===[[Nintendo 3DS]]===
+{| class="wikitable sortable"
+|-
+! Game !! Version !! Notes
+|-
+| [[NekoBop]] || 5.6.6f2 || New Nintendo 3DS
+|-
+| [[Soccer Shootout]] || 5.6.5f1 || New Nintendo 3DS
+|}
+
+===[[Nintendo Switch]]===
+{| class="wikitable sortable"
+|-
+! Game !! Version !! Notes
+|-
+| [[Advance Wars 1+2: Re-Boot Camp]] || ?
+|-
+| [[BoxBoy! + BoxGirl!]] || ?
+|-
+| [[Detective Pikachu Returns]] || ?
+|-
+| [[Disney Illusion Island]] || ?
+|-
+| [[Fire Emblem Engage]] || ?
+|-
+| [[Jump Rope Challenge]] || ?
+|-
+| [[Part Time UFO]] || ? || Mobile version doesn't use Unity
+|-
+| [[Pokémon Brilliant Diamond / Shining Pearl]] || 2019.4.27f1
+|-
+| [[Pokémon Mystery Dungeon: Rescue Team DX]] || ?
+|-
+| [[Snipperclips: Cut It Out, Together!]] || ?
+|-
+| [[Super Mario RPG (Nintendo Switch)|Super Mario RPG]] || 2021.3.15f1 || 2023 remake
+|}
+
+===Multiplatform===
+{| class="wikitable sortable"
+|-
+! Name !! Platforms !! Version !! Notes
+|-
+| [[A Gummy's Life]] || PC, Nintendo Switch, [[PlayStation 5]], [[Xbox Series X/S]] || ?
+|-
+| [[Adventure Time: Finn and Jake's Epic Quest]] || PC, Browser || ?
+|-
+| [[Among Us]] || PC, Mobile, Nintendo Switch, PlayStation 4, PlayStation 5, [[Xbox One]], [[Xbox Series X/S]] || ?
+|-
+| [[Angry Birds 2]] || PC, Mobile || ?
+|-
+| [[Angry Birds Reloaded]] || PC, Mobile || ?
+|-
+| [[Bad Piggies]] || PC, Mobile || ?
+|-
+| [[Baldi's Basics in Education and Learning]] || PC, Mobile || ?
+|-
+| [[Baldi's Birthday Bash]] || PC, Mobile || ?
+|-
+| [[Beat Saber]] || PC, PlayStation 4, PlayStation 5, [[Meta Quest]] || ?
+|-
+| [[Bloons Adventure Time TD]] || PC, Mobile || ?
+|-
+| [[Bloons TD 6]] || PC, Mobile, PlayStation 4, Xbox One || ?
+|-
+| [[Bluey: The Videogame]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Bubsy 4D]] || PC, Nintendo Switch, [[Nintendo Switch 2]], PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 6000.2.1f1 (PC, demo (is this also the same version used for the full release?))
+|-
+| [[Bug Fables: The Everlasting Sapling]] || PC, Nintendo Switch, PlayStation 4, Xbox One, [[Amazon Luna]] || ?
+|-
+| [[Call of Duty: Mobile]] || PC, Mobile || ?
+|-
+| [[Club Penguin Island]] || PC, Mobile || ?
+|-
+| [[Crayola Scoot]] || PC, Nintendo Switch, PlayStation 4, Xbox One || ?
+|-
+| [[Crossy Road]] || PC, Mobile || ?
+|-
+| [[Cuphead]] || PC, Nintendo Switch, PlayStation 4, Xbox One || ?
+|-
+| [[Cult of the Lamb]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Disney Dreamlight Valley]] || PC, Mobile, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[El Silla]] || Browser, Mobile, Wii U || 2019.2.0a7 (Browser), 2017.3.0f3 (Mobile), 5.5.4p3 (Wii U) || Also known as El Silla: Arcade Edition and El Silla - Hit with a Chair
+|-
+| [[Fall Guys]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Fat Dragons]] || PC, Mobile, Wii U, Nintendo 3DS, Nintendo Switch, [[PlayStation Vita]], [[Xbox 360]], Xbox One || 5.5.4p3 (Wii U)
+|-
+| [[Fun with Ragdolls: The Game]] || PC, Mobile || ?
+|-
+| [[Freedom Planet 2]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 5.6.3f1
+|-
+| [[Genshin Impact]] || PC, Mobile, PlayStation 4, PlayStation 5, Xbox Series X/S || ?
+|-
+| [[Getting Over It with Bennett Foddy]] || PC, Mobile || ?
+|-
+| [[Hollow Knight]] || PC, Nintendo Switch, PlayStation 4, Xbox One || ?
+|-
+| [[Hollow Knight: Silksong]] || PC, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Home Sheep Home: Farmageddon Party Edition]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 6000.3.10f1 || Uses Adobe AIR
+|-
+| [[Ice Age: Scrat's Nutty Adventure]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, [[Google Stadia]] || ?
+|-
+| [[Job Simulator]] || PC, PlayStation 4, PlayStation 5, VR || ?
+|-
+| [[Kingdom Hearts: Melody of Memory]] || PC, Nintendo Switch, PlayStation 4, Xbox One || ?
+|-
+| [[KoGaMa]] || PC, Browser, Mobile || 6000.2.7f2
+|-
+| [[LEGO Brawls]] || PC, Mobile, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[LEGO Star Wars: The Yoda Chronicles]] || Browser, Mobile || ?
+|-
+| [[Lil Gator Game]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 6000.0.61f1
+|-
+| [[Little Witch Academia: Chamber of Time]] || PC, PlayStation 4 || ?
+|-
+| [[Lucky's Tale]] || [[PlayStation VR]], Meta Quest || ?
+|-
+| [[Mega Man X DiVE]] || PC, Mobile || 2018.4.36f1 || Also known as Rockman X DiVE
+|-
+| [[Mega Man X DiVE Offline]] || PC, Mobile || 2020.3.41f1 || Also known as Rockman X DiVE Offline
+|-
+| [[Monument Valley]] || PC, Mobile, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[My Singing Monsters Playground]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 2022.3.62f2
+|-
+| [[New Super Lucky's Tale]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One || 2017.4.36f1
+|-
+| [[Nickelodeon All-Star Brawl]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Nickelodeon All-Star Brawl 2]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Nine Sols]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Pac-Man World Re-Pac]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Pad of Time]] || PC, Wii U, Nintendo Switch || 5.5.4p3 (Wii U)
+|-
+| [[Pikuniku]] || PC, Mobile, Nintendo Switch, Xbox One, Google Stadia || ?
+|-
+| [[Pokémon Quest]] || Mobile, Nintendo Switch || ?
+|-
+| [[Pokémon Unite]] || Mobile, Nintendo Switch || ?
+|-
+| [[Popeye]] || Nintendo Switch, PlayStation 4 || ?
+|-
+| [[Postal: Brain Damaged]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Q*bert Rebooted]] || PC, Mobile, PlayStation 3, PlayStation 4, PlayStation Vita, Xbox One || 4.5.4p3
+|-
+| [[Rec Room]] || PC, Mobile, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Meta Quest || 6000.0.27f1 (final version) || Rec Room used different versions of Unity; version number may be stripped
+|-
+| [[Runbow]] || PC, Wii U, New Nintendo 3DS, Nintendo Switch, PlayStation 4, Xbox One || ?
+|-
+| [[Sonic Rumble]] || PC, Mobile || 2022.3.64f1 || Uses custom .bdl files
+|-
+| [[Sonic Superstars]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 2021.3.25f1
+|-
+| [[SpongeBob HeroPants]] || Nintendo 3DS, PlayStation Vita, Xbox 360 || ?
+|-
+| [[SpongeBob SquarePants: The Patrick Star Game]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Star Trek Fleet Command]] || PC, Mobile || ?
+|-
+| [[Star Wars Commander]] || PC, Mobile || ?
+|-
+| [[Stick Fight]] || PC, Nintendo Switch, PlayStation 4, Xbox One || ?
+|-
+| [[Super Animal Royale]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Google Stadia || ?
+|-
+| [[Super Bomberman R]] || PC, Nintendo Switch, PlayStation 4, Xbox One || ?
+|-
+| [[Super Bomberman R Online]] || PC, Nintendo Switch, PlayStation 4, Xbox One, Google Stadia || 2019.4.0f1
+|-
+| [[Super Chipflake Ü: Quest for the Uncooked Schnitzel]] || PC, Nintendo Switch || 2021.3.45f1
+|-
+| [[Super Lucky's Tale]] || PC, Xbox One || 5.6.2p4
+|-
+| [[Super Monkey Ball: Banana Mania]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || ?
+|-
+| [[Super POTUS Trump]] || PC, Mobile || 5.5.0f3
+|-
+| [[Suzy Cube]] || PC, Mobile || 2017.4.40f1
+|-
+| [[Tembo the Badass Elephant]] || PC, PlayStation 4, Xbox One || 4.3.4f1
+|-
+| [[The Peanuts Movie: Snoopy's Grand Adventure]] || Wii U, Nintendo 3DS, PlayStation 4, Xbox 360, Xbox One || 4.3.7f1 (Wii U), 4.1.0f4 (3DS), 4.3.7p4 (PS4)
+|-
+| [[Untitled Goose Game]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 2018.4.1f1
+|-
+| [[What the Golf?]] || PC, Mobile, Nintendo Switch, PlayStation 4, PlayStation 5 || 2020.3.48f1 || Older versions use different versions of Unity (eg. 2020.3.18f1); version number may be stripped
+|-
+| [[Yeah! You Want "Those Games," Right? So Here You Go! Now, Let's See You Clear Them!]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5 || 2022.2.11f1
+|-
+| [[YIIK: A Postmodern RPG]] || PC, Nintendo Switch, PlayStation 4 || ?
+|-
+| [[Yooka-Laylee]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 5.4.3p3
+|-
+| [[Yooka-Laylee and the Impossible Lair]] || PC, Nintendo Switch, PlayStation 4, Xbox One, Amazon Luna || ?
+|-
+| [[Yooka-Replaylee]] || PC, Nintendo Switch 2, PlayStation 5, Xbox Series X/S || ?
+|}
