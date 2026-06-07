@@ -20,7 +20,7 @@
 * .lz - Compression format
 
 ==Ripping Tools==
-* [https://github.com/KillzXGaming/Switch-Toolbox Switch Toolbox] - A tool that can open, extract, and modify the game's sprites/textures, models, etc. (certain models, such as the thing models, won't export with their UVs intact. If that happens, you'll need to use 3DS Max)
+* [https://github.com/KillzXGaming/Switch-Toolbox Switch Toolbox] - A tool that can open, extract, and modify the game's sprites/textures, models, etc. (certain models, such as the Thing models, won't export with their UVs intact. If this happens, you'll need to use 3DS Max instead)
 * [http://aluigi.altervista.org/quickbms.htm QuickBMS] - A program that can extract files (you'll need [https://mega.nz/#!i0RGAK5J!Rarf0jd4sLUdMam1beWHK_MXwL2tOi2mn8F6lZAAYF4 this QuickBMS script], written by Random Talking Bush, to decompress the .lz files)
 * 3DS Max - A 3D computer graphics program (you'll need [https://github.com/RandomTBush/RTB-3DSMax-Scripts/blob/main/Scripts/NintendoWiiU-Switch_BFRES.ms this MaxScript], written by ItsEasyActually and Random Talking Bush, to import models (they'll need to be decompressed with the aforementioned QuickBMS script))
 
@@ -28,3 +28,4 @@
 * [https://www.spriters-resource.com/wii_u/papermariocolorsplash/ The Spriters Resource]
 * [https://www.models-resource.com/wii_u/papermariocolorsplash/ The Models Resource]
 * [https://www.textures-resource.com/wii_u/papermariocolorsplash/ The Textures Resource]
+* [https://sounds.spriters-resource.com/wii_u/papermariocolorsplash/ The Sounds Resource]
