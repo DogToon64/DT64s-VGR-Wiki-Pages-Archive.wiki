@@ -1,0 +1,304 @@
+'''Unreal Engine''' is a [[Game Engines|game engine]] created by Epic Games in May of 1998. Since then, 5 majorly different versions of the engine have been released. It's supported by multiple platforms, and as such, is a commonly used engine used by many different developers.
+
+==Tools==
+There are a couple of tools that exist for ripping assets from Unreal Engine games. 
+===[http://www.gildor.org/en/projects/umodel#files UModel]===
+'''UModel''' is a tool for ripping visual assets from most games using Unreal Engine from 1 to 4. The github repo for it can be found [https://github.com/gildor2/UModel ''here,''] and the compatibility can be found [https://www.gildor.org/projects/umodel/compat ''here.'']
+
+====Variants====
+Since the UModel hasn't been updated since 2023 (with the Linux version last updated in 2022), there are modified versions of UModel available. One build such as [https://www.gildor.org/smf/index.php/topic,7906.0.html this one] is able to rip facial morphs (as separate meshes) from certain games like Mario & Luigi: Brothership. It also adds support for certain Unreal Engine 5 games.
+
+===[https://github.com/4sval/FModel FModel]===
+'''FModel''' is another tool like '''UModel''' but for games using versions 4 to 5. Some Unreal Engine 5 games might require a mapping file, though.
+
+==List of games using Unreal Engine==
+''The following lists are not complete; feel free to add any game that runs on the aforementioned engine to any of the lists.''
+===[[PC]]===
+{| class="wikitable sortable"
+|-
+! Name !! Version !! AES Key Required? !! Notes
+|-
+| [[Brother Bear]] || 1 || ? || Only the PC version uses Unreal Engine
+|-
+| [[Crab Champions]] || 4.27 || No
+|-
+| [[Goat Of Duty]] || 4.15 || ?
+|-
+| [[Harry Potter and the Philosopher's Stone]] || 1.? || ? || Only the PC version uses Unreal Engine
+|-
+| [[Hatred]] || 4.15 || No
+|-
+| [[Lemony Snicket's A Series of Unfortunate Events]] || 2 || No
+|-
+| [[Postal 2]] || 2 || No
+|-
+| [[Shark Tale]] || 2 || No || Only the PC version uses Unreal Engine
+|-
+| [[Shrek 2]] || 2 || No || Only the PC version uses Unreal Engine
+|-
+| [[Spider-Man 2]] || 2 || No || Only the PC version uses Unreal Engine
+|-
+| [[Unreal]] || 1 || ?
+|-
+| [[Unreal Tournament (Cancelled video game)|Unreal Tournament]] (Cancelled) || 4.? || ?
+|-
+| [[Unreal Tournament 2003]] || 2 || ?
+|-
+| [[Unreal Tournament 2004]] || 2 || ?
+|-
+| [[Vanguard: Saga of Heroes]] || 2 || ?
+|}
+
+===[[Browser]]===
+{| class="wikitable sortable"
+|-
+! Name !! Version !! AES Key Required? !! Notes
+|-
+| [[GLITCH KARTS]] || 4.27 || Yes
+|}
+
+===[[Mobile]]===
+{| class="wikitable sortable"
+|-
+! Name !! Version !! AES Key Required? !! Notes
+|-
+| [[Batman: Arkham City Lockdown]] || 3 || ? || Spin-off of Batman: Arkham City; not to be confused with said game
+|-
+| [[Batman: Arkham Origins Mobile]] || 3 || ? || Spin-off of Batman: Arkham Origins; not to be confused with said game
+|-
+| [[Mortal Kombat Mobile]] || 3 (Mortal Kombat X Mobile), 4.? || ? || Formerly known as Mortal Kombat X and Mortal Kombat X Mobile
+|-
+| [[WWE Immortals]] || 3 || ?
+|}
+
+===[[Virtual Reality]]===
+{| class="wikitable sortable"
+|-
+! Name !! Version !! Platform !! AES Key Required? !! Notes
+|-
+| [[Cyber Danganronpa VR: The Class Trial]] || 4.? || [[PlayStation 4]] ([[PlayStation VR]]) || ?
+|-
+| [[First Steps]] || 4.18 || [[Oculus Quest]] || No
+|-
+| [[Star Wars: Tales From The Galaxy's Edge]] || 4.24 || [[PlayStation VR2]], Oculus Quest, [[Meta Quest]] || ?
+|-
+| [[Vader Immortal: A Star Wars VR Series]] || 4.19 || PlayStation VR, Oculus Quest || ?
+|}
+
+===[[Nintendo Switch]]===
+{| class="wikitable sortable"
+|-
+! Name !! Version !! AES Key Required? !! Notes
+|-
+| [[Mario & Luigi: Brothership]] || 4.27 || No
+|-
+| [[Pikmin 4]] || 4.? || ?
+|-
+| [[Princess Peach: Showtime!]] || 4.27 || Yes
+|-
+| [[Yoshi's Crafted World]] || 4.18 || No
+|}
+
+===[[Nintendo Switch 2]]===
+{| class="wikitable sortable"
+|-
+! Name !! Version !! AES Key Required? !! Notes
+|-
+| [[Yoshi and the Mysterious Book]] || 5.? || ?
+|}
+
+===[[Xbox]]===
+{| class="wikitable sortable"
+|-
+! Name !! Version !! AES Key Required? !! Notes
+|-
+| [[Unreal Championship]] || 2 || ?
+|-
+| [[Unreal Championship 2: The Liandri Conflict]] || 2.5 || ?
+|}
+
+===Multiplatform===
+{| class="wikitable sortable"
+|-
+! Name !! Platform !! Version !! AES Key Required? !! Notes
+|-
+| [[Ark: Survival Ascended]] || PC, [[PlayStation 5]], [[Xbox Series X/S]] || 5.5, 5.2 (older versions) || ?
+|-
+| [[Ark: Survival Evolved]] || PC, Mobile, Nintendo Switch, PlayStation 4, [[Xbox One]], [[Google Stadia]] || 4.? || ?
+|-
+| [[Batman: Arkham Asylum]] || PC, Nintendo Switch, [[PlayStation 3]], PlayStation 4, [[Xbox 360]], Xbox One|| 3 || ?
+|-
+| [[Batman: Arkham City]] || PC, [[Wii U]], Nintendo Switch, PlayStation 3, PlayStation 4, Xbox 360, Xbox One || 3 || ?
+|-
+| [[Batman: Arkham Knight]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 3 || ?
+|-
+| [[Batman: Arkham Origins]] || PC, Wii U, PlayStation 3, Xbox 360 || 3 || ?
+|-
+| [[Batman: Arkham VR]] || PC, PlayStation 4 (PlayStation VR) || 4.? || ?
+|-
+| [[BioShock]] || PC, Mobile, PlayStation 3, Xbox 360 || 2.5 || ?
+|-
+| [[BioShock 2]] || PC, PlayStation 3, Xbox 360 || 2.5 || ?
+|-
+| [[BioShock 2: Minerva's Den]] || PC, PlayStation 3, Xbox 360 || 2.5 || ?
+|-
+| [[BioShock Infinite]] || PC, PlayStation 3, Xbox 360 || 3 || ?
+|-
+| [[BioShock Infinite: Burial at Sea]] || PC, PlayStation 3, Xbox 360 || 3 || ?
+|-
+| [[Borderlands]] || PC, Nintendo Switch, PlayStation 3, PlayStation 4, Xbox 360, Xbox One || 3 || No
+|-
+| [[Borderlands 2]] || PC, Mobile, Nintendo Switch, PlayStation 3, PlayStation 4, [[PlayStation Vita]], Xbox 360, Xbox One || 3 || No
+|-
+| [[Borderlands 3]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Google Stadia || 4.? || ?
+|-
+| [[Borderlands 4]] || PC, Nintendo Switch 2, PlayStation 5, Xbox Series X/S || 5.? || ?
+|-
+| [[Borderlands: The Pre-Sequel]] || PC, Mobile, Nintendo Switch, PlayStation 3, PlayStation 4, Xbox 360, Xbox One || 3 || ?
+|-
+| [[CoComelon: Play With JJ]] || Mobile, Nintendo Switch || 4.27 || No
+|-
+| [[Concord]] || PC, PlayStation 5 || 5.? || ?
+|-
+| [[Crash Bandicoot 4: It's About Time]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.24 || ?
+|-
+| [[Crash Team Rumble]] || PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Days Gone]] || PC, PlayStation 4, PlayStation 5 || 4.? || ?
+|-
+| [[DC Universe Online]] || PC, Nintendo Switch, PlayStation 3, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 3 || ?
+|-
+| [[Dragon Ball Z: Kakarot]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Google Stadia || 4.21 || ?
+|-
+| [[Dragon Quest XI: Echoes of an Elusive Age]] || PC, Nintendo Switch, PlayStation 4 || 4.? || ? || Also simply known as Dragon Quest XI
+|-
+| [[Enchanted Portals]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Epic Mickey: Rebrushed]] || PC, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ? || The original game for the [[Wii]] doesn't use Unreal Engine
+|-
+| [[Five Nights at Freddy's: Help Wanted]] || PC, Mobile, Nintendo Switch, PlayStation 4 (PlayStation VR), PlayStation 5 (PlayStation VR2), Xbox One, Oculus Quest || 4.21 || ? || Also known as Five Nights at Freddy's VR: Help Wanted
+|-
+| [[Fortnite]] || PC, Mobile, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4-5 || Yes || Older versions used Unreal Engine 4 while current versions use Unreal Engine 5
+|-
+| [[Goat Simulator]] || PC, Mobile, PlayStation 3, PlayStation 4, Xbox 360, Xbox One || 3 || ?
+|-
+| [[Goat Simulator 3]] || PC, Mobile, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Goat Simulator: Remastered]] || PC, PlayStation 5, Xbox Series X/S || 4.? || ?
+|-
+| [[Gotham Knights]] || PC, PlayStation 5, Xbox Series X/S || 4.? || ?
+|-
+| [[A Hat in Time]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 3 || ?
+|-
+| [[Hello Neighbor]] || PC, Mobile, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Google Stadia || 4.? || ?
+|-
+| [[Hogwarts Legacy]] || PC, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Injustice 2]] || PC, Mobile, PlayStation 4, Xbox One || 3, 4.? (mobile versions) || ?
+|-
+| [[Injustice: Gods Among Us]] || PC, Mobile, [[Arcade]], Wii U, PlayStation 3, PlayStation 4, PlayStation Vita, Xbox 360 || 3 || ?
+|-
+| [[It Takes Two]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.26 || ?
+|-
+| [[Kingdom Hearts III]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 4.? || ?
+|-
+| [[Lego Batman: Legacy of the Dark Knight]] || PC, Nintendo Switch 2, PlayStation 5, Xbox Series X/S || 5.? || ?
+|-
+| [[Jump Force]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 4.19 || No
+|-
+| [[Marvel vs. Capcom: Infinite]] || PC, PlayStation 4, Xbox One || 4.15 || ?
+|-
+| [[Master Detective Archives: Rain Code]] || PC, Nintendo Switch, PlayStation 5, Xbox Series X/S || 4.27 || No
+|-
+| [[Mighty No. 9]] || PC, Wii U, PlayStation 3, PlayStation 4, Xbox 360, Xbox One || 3 || ?
+|-
+| [[Minecraft Dungeons]] || PC, Arcade, Nintendo Switch, PlayStation 4, Xbox One || 4.22 || Yes
+|-
+| [[Mortal Kombat (2011)|Mortal Kombat]] || PC, PlayStation 3, PlayStation Vita, Xbox 360 || 3 || No || 2011 reboot; also known as Mortal Kombat 9
+|-
+| [[Mortal Kombat 1]] || PC, Nintendo Switch, PlayStation 5, Xbox Series X/S || 4.? || ?
+|-
+| [[Mortal Kombat 11]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Google Stadia || 3 || ?
+|-
+| [[Mortal Kombat Arcade Kollection]] || PC, PlayStation 3, Xbox 360 || 3 || ?
+|-
+| [[Mortal Kombat vs. DC Universe]] || PlayStation 3, Xbox 360 || 3 || No
+|-
+| [[Mortal Kombat X]] || PC, PlayStation 4, Xbox One || 3 || ? || Not to be confused with Mortal Kombat Mobile
+|-
+| [[My Hero: One’s Justice]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 4.18 || No || Also known as My Hero Academia: One's Justice
+|-
+| [[My Hero: One's Justice 2]] || PC, Nintendo Switch, PlayStation 4, Xbox One, Google Stadia || 4.21 || ? || Also known as My Hero Academia: One's Justice 2
+|-
+| [[My Hero: Ultra Rumble]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 4.? || No || Also known as My Hero Academia: Ultra Rumble
+|-
+| [[New Tales from the Borderlands]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[No More Heroes III]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Outriders]] || PC, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Google Stadia || 4.? || ?
+|-
+| [[Pac-Man Mega Tunnel Battle: Chomp Champs]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.27 || ?
+|-
+| [[Palworld]] || PC, PlayStation 5, Xbox One, Xbox Series X/S || 5.? || ?
+|-
+| [[Planet 51]] || PlayStation 3, Xbox 360 || 3 || No || The Wii version doesn't use Unreal Engine
+|-
+| [[Postal 4: No Regerts]] || PC, PlayStation 4, PlayStation 5 || 4.27 || No
+|-
+| [[Postal Redux]] || PC, Nintendo Switch, PlayStation 4 || 4.15 (PC), 4.26 (Nintendo Switch) || No
+|-
+| [[Rocket League]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 3 || ?
+|-
+| [[Rumbleverse]] || PC, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Sackboy: A Big Adventure]] || PC, PlayStation 4, PlayStation 5 || 4.25 || ?
+|-
+| [[Samson: A Tyndalston Story]] || PC, PlayStation 5, Xbox Series X/S || 5.? || ?
+|-
+| [[Sea of Thieves]] || PC, PlayStation 5, Xbox One, Xbox Series X/S || 4.10 || ?
+|-
+| [[Snake Pass]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 4.? || ?
+|-
+| [[Sonic Racing: CrossWorlds]] || PC, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 5.4 || Yes
+|-
+| [[SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated]] || PC, Mobile, Nintendo Switch, PlayStation 4, Xbox One, Google Stadia || 4.23 || ?
+|-
+| [[Spyro Reignited Trilogy]] || PC, Nintendo Switch, PlayStation 4, Xbox One || 4.19 || ?
+|-
+| [[Star Wars: Hunters]] || Mobile, Nintendo Switch || ? || ?
+|-
+| [[Star Wars: Republic Commando]] || PC, Nintendo Switch, PlayStation 4, Xbox || 2 || No
+|-
+| [[Star Wars Jedi: Fallen Order]] || PC, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Google Stadia || 4.21 || ?
+|-
+| [[Star Wars Jedi: Survivor]] || PC, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Stray]] || PC, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Street Fighter V]] || PC, Arcade, PlayStation 4 || 4.6 || ?
+|-
+| [[Suicide Squad: Kill the Justice League]] || PC, PlayStation 5, Xbox Series X/S || 4.? || ?
+|-
+| [[Tiny Tina's Wonderlands]] || PC, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Tony Hawk's Pro Skater 1 + 2]] || PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.24 || ?
+|-
+| [[Tony Hawk's Pro Skater 3 + 4]] || PC, Nintendo Switch, Nintendo Switch 2, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S || 4.? || ?
+|-
+| [[Tony Hawk's Pro Skater 5]] || PlayStation 3, PlayStation 4, Xbox 360, Xbox One || 3 || ?
+|-
+| [[Tony Hawk's Pro Skater HD]] || PC, PlayStation 3, Xbox 360 || 3 || ?
+|-
+| [[Travis Strikes Again: No More Heroes]] || PC, Nintendo Switch, PlayStation 4 || 4.20 || ?
+|-
+| [[Turok]] || PC, PlayStation 3, Xbox 360 || 3 || ?
+|-
+| [[Unreal II: The Awakening]] || PC, Xbox || 2 || ?
+|-
+| [[Unreal Tournament]] || PC, [[PlayStation 2]], [[Dreamcast]] || 1 || ?
+|-
+| [[Unreal Tournament 3]] || PC, PlayStation 3, Xbox 360 || 3 || ?
+|-
+| [[WWE 2K Battlegrounds]] || PC, Nintendo Switch, PlayStation 4, Xbox One, Google Stadia || 4.24 || ?
+|}
