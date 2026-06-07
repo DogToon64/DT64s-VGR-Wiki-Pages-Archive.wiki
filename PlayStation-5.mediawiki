@@ -1,0 +1,14 @@
+{{WIP}}
+
+The '''PlayStation 5''' is a console made by Sony Interactive Entertainment and was released on November 19, 2020 and certain countries later in 2021.
+
+It is one of the first ninth generation consoles, the successor to the [[PlayStation 4]], and it's capable of displaying graphics at a 4K resolution.
+
+==Suggested Emulators==
+Since PlayStation 5 emulation is currently in progress, do not expect games to run at full speed.
+
+===[https://github.com/InoriRus/Kyty Kyty]===
+Kyty is an open source, in-progress PlayStation 4 & 5 emulator that is able to play certain PlayStation 4 games and supports PlayStation 5 homebrews.
+
+{{Consoles}}
+[[Category:Consoles]]
