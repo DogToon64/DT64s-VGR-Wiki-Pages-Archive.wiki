@@ -1,0 +1,32 @@
+{{WIP}}
+
+{{Gameinfo
+| title=        Mario Kart 8
+| developers=   [[:Category:Games developed by Nintendo EAD|Nintendo EAD]], [[:Category:Games developed by Bandai Namco Studios|Bandai Namco Studios]]
+| publisher=    Nintendo
+| system=       Wii U
+}}
+
+'''''Mario Kart 8''''' is a racing game developed by Nintendo EAD and Bandai Namco Studios and published by Nintendo. It was released on May 29, 2014 in Japan and elsewhere a day later for the [[Wii U]]. An enhanced port titled '''''[[Mario Kart 8 Deluxe]]''''' was released for the [[Nintendo Switch]] on April 28, 2017.
+
+==File Formats==
+* '''[[SZS|.szs]]''' - Compressed File
+* '''[[BFLIM|.bflim]]''' - Image Format
+* '''[[BFRES|.bfres]]''' - Model and Texture Format
+* '''[[BFSAR|.bfsar]]''' - Audio Archive
+* '''[[BARS|.bars]]''' - Sound Archive
+* '''[[BFSTM|.bfstm]]''' - Music Data
+
+==Ripping Tools==
+* [https://github.com/KillzXGaming/Switch-Toolbox Switch Toolbox] - A tool that can view and extract many of the game's files (eg. .bfres files).
+* [https://gota7.github.io/Citric-Composer/ Citric Composer] - An audio tool that can view and extract the game's audio files.
+
+==VG Resource Pages==
+* [https://www.spriters-resource.com/wii_u/mariokart8/ The Spriters Resource]
+* [https://www.models-resource.com/wii_u/mariokart8/ The Models Resource]
+* [https://www.textures-resource.com/wii_u/mariokart8/ The Textures Resource]
+* [https://www.sounds-resource.com/wii_u/mariokart8/ The Sounds Resource]
+
+[[Category:Wii U Games]]
+[[Category:Games developed by Nintendo EAD|Nintendo EAD]]
+[[Category:Games developed by Bandai Namco Studios|Bandai Namco Studios]]
